@@ -1,3 +1,3 @@
-Jason Shi
-Alec Xia
-Max Shi
+Jason Shi  
+Alec Xia  
+Max Shi  
